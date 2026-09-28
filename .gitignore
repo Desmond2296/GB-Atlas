@@ -46,3 +46,6 @@ ref/*.zip
 # 3 MB and it is the provenance root for everything in code/ and docs/, so it IS
 # committed. Listed here only to document the decision.
 !b22443e5_*.json
+
+# manifest build log (regenerate with code/make_manifest.py)
+data/manifest_build.log
