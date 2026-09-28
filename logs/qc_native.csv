@@ -1,0 +1,6 @@
+dataset,clean_path,n_cells,n_genes,nnz,is_raw_counts,median_umi,mean_umi,median_genes,median_pct_mito,mean_pct_mito,n_mito_genes,n_duplicate_symbols_suffixed,file_size_gb
+pedHGG_myeloid,/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_pedHGG_myeloid.h5ad,24551,19089,47059393,True,3117.0,3742.434076005051,1834.0,1.1655011655011656,1.828177367765775,13,5,0.115
+NBL_macrophage,/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_NBL_macrophage.h5ad,14344,20537,35855769,True,4363.0,5050.372490239822,2416.0,1.0769085439404729,1.6115969101722176,13,9,0.09
+adultGBM_GBmap,/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_adultGBM_GBmap.h5ad,338564,27632,718129363,True,4987.0,27276.72240698952,1758.0,2.9219447114590604,4.500090307001513,34,7,1.818
+pedHGG_whole,/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_pedHGG_whole.h5ad,401253,19089,913755228,True,3611.0,4977.344219233252,2061.0,1.2519945992389836,2.026156308104604,13,5,2.159
+NBL_whole,/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_NBL_whole.h5ad,372619,20537,988725161,True,4115.0,5786.41231928592,2341.0,0.8389803162310423,1.575894663691825,13,9,2.309

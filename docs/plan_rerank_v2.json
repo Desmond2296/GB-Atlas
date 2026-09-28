@@ -1,0 +1,65 @@
+{
+  "version": 4,
+  "created_at": "2026-09-21T10:09:09.077Z",
+  "task_summary": "Pan-brain CD44-locus payload screen, rebuilt from human data with no reuse of prior results",
+  "agents": [],
+  "phases": [
+    {
+      "name": "Plan",
+      "delegations": [
+        {
+          "steps": [
+            {
+              "title": "Re-discover the human dataset space and freeze the rubric",
+              "description": "Start clean: no prior inventory, scorecard or candidate list from this project is read or carried forward, and the earlier picks (sMERTK, shAHR) enter this pass with no standing. Re-query CELLxGENE Discover and GEO/SRA for HUMAN single-cell, single-nucleus and spatial datasets covering adult glioblastoma, IDH-mutant glioma, paediatric high-grade glioma and H3K27M/H3G34 diffuse midline glioma, medulloblastoma, ependymoma and high-risk neuroblastoma, in two arms: treatment-naive, and CAR-T-treated or CAR-T-product (any CAR target — EGFRvIII, IL13Ra2, GD2, B7-H3, HER2). Record per dataset: accession, modality, n cells/spots, donors, compartment labels present, treatment arm, whether tumour infiltrate vs blood vs CSF vs product, and download feasibility. Then write the scoring rubric BEFORE any gene is looked at, so nothing can be back-fitted: (G1) for a secreted or membrane payload the target must be restricted to the TAM/monocyte/macrophage compartment and largely absent from malignant, T-cell and vascular compartments — for an intrinsic payload there is no functional restriction, only T-cell expression evidence; (G2) present in at least 2 of 3 tumour families for a pan-brain claim, else labelled tumour-restricted; (G3) direction of change under CAR-T treatment must not oppose the intended intervention; (G4) the human evidence must be quantitative and compartment-resolved, not literature-asserted. Deliverables: atlas_inventory.csv and scoring_rubric.md."
+            },
+            {
+              "title": "Build the treatment-naive human pan-brain reference",
+              "description": "Download the naive human atlases selected in step 1 and recompute everything from the raw count objects — no numbers are inherited. Harmonise compartment labels into a common vocabulary (malignant, TAM/myeloid, microglia-like, monocyte/DC, T/NK, B/plasma, oligodendrocyte/OPC, astrocyte, neuron/neuroblast, endothelial/pericyte) and, where a dataset ships finer myeloid states, keep them as a second level. For every protein-coding gene compute per-compartment detection fraction, mean CPM and per-donor variability, plus a myeloid-restriction index (myeloid detection minus the maximum of malignant, T-cell and vascular detection) and a pan-brain breadth score across tumour families. Checkpoint the compartment x gene matrices as naive_compartment_expression.parquet so later steps and any re-ranking do not re-download. Deliverable figure: fig_compartment_qc.png — cells per compartment per dataset plus median UMI depth, so every later percentage can be read against the depth that produced it."
+            },
+            {
+              "title": "Build the CAR-T-treated human reference",
+              "description": "Download and harmonise every CAR-T arm found in step 1 (expected: GSE242790 EGFRvIII + pembrolizumab adult GBM, GSE255850 IL13Ra2 locoregional HGG, GSE186802 GD2 H3K27M DMG, GSE284343 GD2 neuroblastoma, plus anything new the re-query surfaces). Verify per deposit what material each object actually contains and label it explicitly — a product-only or CSF-only deposit cannot speak to the tumour microenvironment and must not be pooled with infiltrate. Recompute the same genome-wide compartment x gene matrices as step 2, then contrast treated versus naive at compartment level (myeloid compartment, T-cell compartment, malignant compartment separately), reporting per-trial effects and flagging which move in the same direction across trials with different CAR targets. Checkpoint cart_compartment_expression.parquet. Deliverables: cart_vs_naive_contrast.csv and fig_cart_vs_naive.png — multi-trial dot/slope plot of the compartment shifts that reproduce, publication quality."
+            },
+            {
+              "title": "Genome-wide myeloid-directed screen, unrestricted by protein class",
+              "description": "Screen the whole protein-coding transcriptome for TAM/monocyte/macrophage-directed intervention points — not a ligand-receptor pair list, and not restricted to receptors. Rank every gene by the step-2 myeloid-restriction index and breadth, then partition the top of the ranking by what kind of intervention it licenses: cell-surface receptor (trap, dominant-negative, blocking binder, agonist), secreted factor made by TAM (neutralise or degrade), intracellular enzyme or metabolic node reachable from outside the myeloid cell only via a substrate-level or enzymatic payload, transcription factor or epigenetic regulator defining the suppressive state (reachable only via an upstream surface handle, which the screen must name), and engulfment/antigen-presentation machinery. For each top-ranked target state plainly which payload modalities on a CAR-T could act on it and which cannot — a nuclear myeloid TF is a real biological finding and a non-actionable payload target, and the screen must say so rather than quietly dropping it. Deliverables: myeloid_screen_genomewide.csv (gene x tumour family x myeloid pct x malignant/T/vascular pct x restriction index x breadth x CAR-T direction x actionable modality) and fig_myeloid_screen.png — restriction-vs-breadth scatter over all genes with the actionable candidates labelled."
+            },
+            {
+              "title": "Genome-wide CAR-T-intrinsic screen across trials",
+              "description": "Screen the whole transcriptome inside human tumour-infiltrating T cells for intrinsic payloads, with no functional restriction. Pseudobulk per sample, CPM-normalise, and contrast tumour-infiltrating T cells against matched blood and against CAR-T product where each is available, per trial; require the same direction in at least two independent trials for a candidate to be called reproducible, and report single-trial findings as such. Partition the ranked list by class — transcription factor, signalling/kinase-phosphatase, metabolic enzyme or transporter, epigenetic regulator, RNA-binding/translational, surface-but-T-cell-intrinsic — and by direction, since DOWN in tumour licenses over-expression and UP licenses knockdown, dominant-negative or a sensor circuit. Separate genes that are simply activation markers from genes that mark a terminal or suppressed state, using the dysfunction/stemness programs computed from the same data rather than from assumption. Deliverables: intrinsic_screen_genomewide.csv and fig_intrinsic_volcano.png — volcano with the functional classes colour-threaded and top candidates of each class labelled."
+            },
+            {
+              "title": "Spatial confirmation in human tissue",
+              "description": "Test whether the surviving candidate axes actually sit where the intervention has to happen, using human Visium and Xenium sections across tumour families from step 1. Score each spot for TAM content and malignant content from the harmonised signatures, then ask whether each candidate is enriched in TAM-high spots, whether it co-localises with the compartment it must act on, and whether that holds in every tumour family or only some. Report median UMI per spot per section alongside every percentage and mark any series that is depth-censored, so a low rate driven by shallow sequencing is never read as low expression. Deliverables: spatial_candidate_localisation.csv and fig_spatial_localisation.png — per-tumour-family enrichment of each candidate in TAM-high versus TAM-low spots, with section counts and depth annotated."
+            },
+            {
+              "title": "Score, rank, and test the ranking's stability",
+              "description": "Build the composite scorecard from steps 2-6 under the rubric frozen in step 1, scoring the myeloid-directed class and the intrinsic class in one table with per-gate contributions itemised so any rank can be audited. Score the payload architecture explicitly as part of the candidate, not as an afterthought: ligand trap, dominant-negative receptor, secreted enzyme, blocking or agonist binder, bispecific myeloid engager, knockdown, over-expression, and sensor-actuator circuit are all admissible and scored on the same human evidence. Then perturb the rubric weights (uniform, myeloid-restriction-weighted, pan-brain-breadth-weighted, CAR-T-induction-weighted) and report whether the top two survive every weighting — a candidate that wins under only one weighting is reported as conditional, not as rank 1. Deliverables: scorecard.csv, rank_stability.csv and fig_ranking.png — ranked lollipop with per-gate contributions stacked and the two picks highlighted."
+            },
+            {
+              "title": "Ranked memo with a tri-injection falsification plan",
+              "description": "Write the decision memo: the two picks with rank justification, the mechanism each engages, the human evidence behind every number quoted, and an explicit retired-candidates table giving the one-line reason each alternative lost — including whether the two picks from the earlier independent pass are recovered by this rebuilt analysis or displaced, which is a meaningful check either way. State for each pick whether the claim is pan-brain or tumour-restricted. Then a falsification plan for your actual experiment: the cheap 3-way co-culture readout (CD44-edited CAR-T + yolk-sac iPSC-macrophage + human tumour line) that could kill the idea before any mouse goes in, what to measure and at what timepoint, the stoichiometry or dose check for any secreted payload, and the NSG co-injection arms with their expected direction and the result that would refute the pick. Close with limitations stated plainly: partial patient pairing in the CAR-T cohorts, depth censoring where it applies, compartments present in the human data but absent from an NSG co-injection, and anything the human data cannot arbitrate. Deliverable: cd44_payload_ranking.md with all figures embedded."
+            }
+          ]
+        }
+      ],
+      "id": "phase-0"
+    }
+  ],
+  "desired_outputs": [
+    "Ranked memo (cd44_payload_ranking.md) naming two CD44-locus payloads with rank justification and a retired-candidate table",
+    "Composite scorecard and weight-sensitivity tables (scorecard.csv, rank_stability.csv)",
+    "Genome-wide myeloid-directed screen across human brain tumour families (myeloid_screen_genomewide.csv)",
+    "Genome-wide CAR-T-intrinsic screen pooled across human CAR-T trials (intrinsic_screen_genomewide.csv)",
+    "Treated-versus-naive compartment contrast across multiple human CAR-T trials (cart_vs_naive_contrast.csv)",
+    "Spatial localisation of the surviving candidates in human sections (spatial_candidate_localisation.csv)",
+    "Rebuilt human dataset inventory and frozen scoring rubric (atlas_inventory.csv, scoring_rubric.md)",
+    "Compartment x gene expression checkpoints (naive_compartment_expression.parquet, cart_compartment_expression.parquet)",
+    "Publication-quality figures: compartment_qc, cart_vs_naive, myeloid_screen, intrinsic_volcano, spatial_localisation, ranking"
+  ],
+  "feasibility": {
+    "rationale": "Rebuilt from raw human data with nothing inherited from the earlier pass in this project, and with the screen opened up from ligand-receptor pairs to the whole protein-coding transcriptome. Main uncertainties: (i) re-downloading and harmonising the naive atlases plus four CAR-T deposits is the bulk of the runtime and some GEO objects may ship without usable compartment labels or contain only product/CSF material, which constrains what the treated arm can claim; (ii) a genome-wide myeloid screen will surface high-scoring targets that are biologically real but not reachable by any payload a T cell can deliver, so the actionability call is a judgement the memo must make explicitly rather than hide in a filter; (iii) tumour families differ in available depth, so some pan-brain statements will be depth-limited rather than negative. Discovery is human-only throughout; the mouse validation tier and the cassette design step are both out of scope. Deliverable is a ranked, falsifiable shortlist, not a validated construct.",
+    "confidence": "medium"
+  }
+}

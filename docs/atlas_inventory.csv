@@ -1,0 +1,21 @@
+tier,tumour_family,source,accession,modality,material,n_unit,cart_status,labels,use,status
+discovery-naive,Adult glioblastoma,CELLxGENE,c888b684 (Core GBmap),scRNA integrated atlas,tumour tissue,"338,564 cells",naive,CL cell_type + author,compartment x gene reference,selected
+discovery-naive,Paediatric HGG incl. H3K27M/G34,CELLxGENE,843c1459,snRNA whole tissue,tumour tissue,"401,253 nuclei / 16 patients",naive,CL cell_type + molecularClass,compartment x gene reference,selected
+discovery-naive,Paediatric HGG (myeloid subset),CELLxGENE,4fa18826,snRNA myeloid,tumour tissue,"24,551 nuclei / 16 patients",naive,11 author myeloid states,myeloid state resolution,selected
+discovery-naive,High-risk neuroblastoma,CELLxGENE,afae4675,snRNA whole tissue,tumour tissue,"372,619 nuclei / 22 donors",naive (DX + post-chemo),CL cell_type + DX/PTX,compartment x gene reference,selected
+discovery-naive,Neuroblastoma (macrophage subset),CELLxGENE,7b95971d,snRNA macrophage,tumour tissue,"14,344 nuclei / 22 donors",naive (DX + post-chemo),8 author macrophage states,myeloid state resolution,selected
+discovery-naive,Adult glioblastoma,CELLxGENE,56c4912d (Extended GBmap),scRNA+snRNA atlas,tumour tissue,"1,135,677 cells",naive,yes,superset of Core GBmap,"excluded: 8 GB+ superset, Core GBmap sufficient"
+treated-CART,Adult glioblastoma,GEO,GSE242790,scRNA 10x,"tumour biopsy + blood, pre/post",30 samples / 7 patients,EGFRvIII CAR-T + pembrolizumab,none shipped (author matrices),treated-vs-naive TME contrast; intrinsic screen,selected
+treated-CART,"Paediatric CNS tumours (DMG, ependymoma, others)",GEO,GSE261235,scRNA + scTCR,"CSF, PBMC, product, tumour pre/post",37 samples / 5 patients,IL13BBz CAR-T locoregional,Seurat objects shipped,intrinsic screen; CSF axis,selected
+treated-CART,H3K27M DMG,GEO,GSE186802,scRNA 10x,CSF + CAR-T product,"65,598 cells / 4 patients",GD2 CAR-T (NCT04196413),metadata csv shipped,intrinsic screen (CSF/product),selected
+treated-CART,High-grade glioma,GEO,GSE255850,scRNA + CITE-seq,CAR-T product only,39 samples / 62 patients,IL13Ra2 CAR-T,Seurat object shipped,product baseline for tumour-vs-product contrast,selected (product-only)
+treated-CART,Neuroblastoma,GEO,GSE284343,scRNA + scTCR multiome,"CAR-T / VST product, blood",12 samples / 3 survivors,GD2 1st-gen CAR,Seurat objects shipped,product baseline; long-term persistence,selected (product-only)
+treated-CART,DMG (in vitro),GEO,GSE305987,scRNA 10x,"sorted CAR-T, day 12 culture",4 samples,B7-H3/GD2/CD276 CARs in vitro,none,tonic-signalling baseline,selected (in vitro)
+treated-CART,Glioblastoma (organoid),GEO,GSE294657,scRNA,CAR-microglia in cortical organoid,4 samples,CAR-microglia,-,not patient material,excluded: organoid model
+spatial,Adult glioblastoma,GEO,GSE237183,Visium,tumour sections,19 sections,naive,spaceranger,candidate localisation,selected
+spatial,Adult IDH-mutant glioma,GEO,GSE341225,Visium,tumour sections,18 sections,naive,spaceranger,candidate localisation,selected
+spatial,H3.3K27M paediatric DMG,GEO,GSE268577,Visium,tumour sections,3 sections,naive,spaceranger,candidate localisation,selected
+spatial,DIPG (whole brainstem),GEO,GSE280990,Visium,infiltrated brainstem,10 sections,naive,h5 + spatial json,candidate localisation,selected
+spatial,Paediatric medulloblastoma,GEO,GSE306506,Visium,tumour sections,7 sections,naive,spaceranger,candidate localisation (4th family),selected
+spatial,Neuroblastoma,GEO,GSE332618,Visium,tumour sections,16 sections,naive,spaceranger + parquet,candidate localisation,selected
+spatial,Glioblastoma (PDX),GEO,GSE268312,Visium,PDX models,30 sections,naive,-,not human host tissue,excluded: PDX

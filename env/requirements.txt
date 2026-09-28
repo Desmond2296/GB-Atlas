@@ -1,0 +1,22 @@
+# Direct dependencies for the GB Atlas / CD44-payload screen environment (env name: gbm-sc)
+# Recovered from Claude Science session b22443e5 "Brain Cancer Atlas & CAR-T Engineering Plan".
+# Session environment was: Python 3.12.14 + scanpy/anndata/h5py/pyarrow (+9), pydeseq2 via pip.
+# Pinned resolution lives in requirements.lock.txt -- install that for an exact rebuild.
+scanpy
+anndata
+h5py
+pyarrow
+pandas
+numpy
+scipy
+matplotlib
+igraph
+leidenalg
+pydeseq2
+statsmodels
+scikit-learn
+numba
+joblib
+requests
+tqdm
+adjustText

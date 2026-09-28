@@ -1,0 +1,48 @@
+# --- environment (rebuildable: bash env/setup_env.sh) ------------------------
+env/gbm-sc/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.numba_cache/
+
+# --- OS ----------------------------------------------------------------------
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# --- large data ---------------------------------------------------------------
+# Data policy: the sequencing payloads are NOT committed as git blobs. They are
+# tracked by content hash in data/MANIFEST.csv and re-fetchable via their
+# recorded accessions (see docs/atlas_inventory.csv and logs/download_urls.tsv).
+#
+# Sizes on disk: raw/ ~22G, clean/ ~19G, atlas/ ~13G  (~55G total)
+# Git cannot usefully version these: several single files exceed 4 GB, which is
+# past what plain git handles well and past the 2 GB/file limit for Git LFS on
+# GitHub. Committing them would roughly double on-disk usage with no ability to
+# push anywhere.
+#
+# To switch a subtree to Git LFS instead, remove its line here and see
+# .gitattributes.
+raw/
+clean/
+atlas/
+
+# Derived heavyweight outputs (regenerate by re-running the pipeline)
+results/figures/*.png
+results/tables/*.parquet
+*.h5ad
+*.loom
+*.mtx
+*.mtx.gz
+
+# Reference downloads (re-fetchable; see code/fetch_refs.sh)
+ref/*.tsv.gz
+ref/*.gz
+ref/*.zip
+
+# --- session export -----------------------------------------------------------
+# 3 MB and it is the provenance root for everything in code/ and docs/, so it IS
+# committed. Listed here only to document the decision.
+!b22443e5_*.json

@@ -1,0 +1,32 @@
+# Text normalisation ----------------------------------------------------------
+*.py    text diff=python
+*.md    text
+*.json  text
+*.csv   text
+*.tsv   text
+*.sh    text eol=lf
+
+# Keep the big recovered reference documents out of diffs; they are generated
+# artefacts of env/extract_session.py, not hand-edited sources.
+docs/SESSION_TRANSCRIPT.txt  -diff linguist-generated
+docs/SESSION_CODE_ONLY.txt   -diff linguist-generated
+
+# Git LFS (optional) ----------------------------------------------------------
+# Not enabled by default. The sequencing payloads are excluded in .gitignore and
+# tracked by hash in data/MANIFEST.csv instead -- see the data policy note there.
+#
+# If you do want LFS for a subtree, install it first:
+#     brew install git-lfs && git lfs install
+# then uncomment the patterns you want and drop the matching .gitignore lines.
+# Note GitHub caps LFS objects at 2 GB each; these files exceed that:
+#     raw/adultGBM_GBmap_c888b684.h5ad   7.6G
+#     clean/cart_GSE255850.h5ad          7.1G
+#     raw/NBL_whole_afae4675.h5ad        4.4G
+#     raw/pedHGG_whole_843c1459.h5ad     4.1G
+#     clean/cart_GSE261235.h5ad          2.6G
+#     clean/native_NBL_whole.h5ad        2.2G
+# so LFS works locally / on a self-hosted remote, but not for a GitHub push.
+#
+# *.h5ad   filter=lfs diff=lfs merge=lfs -text
+# *.parquet filter=lfs diff=lfs merge=lfs -text
+# *.soft.gz filter=lfs diff=lfs merge=lfs -text

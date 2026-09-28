@@ -1,0 +1,89 @@
+GSE261235	GSM8138369	CSF, UPN-514, Cycle 11 Day 1, F04857-GEX_F04902-CAR	CSF	; tissue: CSF; age: 20; gender: Male; ethnicity: White; diagnosis: Recurrent metastatic ependymoma
+GSE261235	GSM8138370	CSF, UPN-514, Cycle 11 Day 1, F04857-GEX_F05038-TCR	CSF	; tissue: CSF; age: 20; gender: Male; ethnicity: White; diagnosis: Recurrent metastatic ependymoma
+GSE261235	GSM8138371	CSF, UPN-515, Cycle 4 Day 2, F04858-GEX_F04903-CAR	CSF	; tissue: CSF; age: 15; gender: Female; ethnicity: White; diagnosis: DIPG
+GSE261235	GSM8138372	CSF, UPN-515, Cycle 4 Day 2, F04858-GEX_F05039-TCR	CSF	; tissue: CSF; age: 15; gender: Female; ethnicity: White; diagnosis: DIPG
+GSE261235	GSM8138373	CSF, UPN-574, Cycle 8 Day 1, F04859-GEX_F04904-CAR	CSF	; tissue: CSF; age: 23; gender: Female; ethnicity: White; diagnosis: Ependymoma, anaplastic
+GSE261235	GSM8138374	CSF, UPN-574, Cycle 8 Day 1, F04859-GEX_F05040-TCR	CSF	; tissue: CSF; age: 23; gender: Female; ethnicity: White; diagnosis: Ependymoma, anaplastic
+GSE261235	GSM8138375	CSF, UPN-514, Cycle 8 Day 1, F04862-GEX_F04906-CAR	CSF	; tissue: CSF; age: 20; gender: Male; ethnicity: White; diagnosis: Recurrent metastatic ependymoma
+GSE261235	GSM8138376	CSF, UPN-514, Cycle 8 Day 1, F04862-GEX_F05042-TCR	CSF	; tissue: CSF; age: 20; gender: Male; ethnicity: White; diagnosis: Recurrent metastatic ependymoma
+GSE261235	GSM8138377	CSF, UPN-515, Cycle 8 Day 1, F04863-GEX_F04907-CAR	CSF	; tissue: CSF; age: 15; gender: Female; ethnicity: White; diagnosis: DIPG
+GSE261235	GSM8138378	CSF, UPN-515, Cycle 8 Day 1, F04863-GEX_F05043-TCR	CSF	; tissue: CSF; age: 15; gender: Female; ethnicity: White; diagnosis: DIPG
+GSE261235	GSM8138379	CSF, UPN-574, Cycle 3, Day 1, F04864-GEX_F04908-CAR	CSF	; tissue: CSF; age: 23; gender: Female; ethnicity: White; diagnosis: Ependymoma, anaplastic
+GSE261235	GSM8138380	CSF, UPN-574, Cycle 3, Day 1, F04864-GEX_F05044-TCR	CSF	; tissue: CSF; age: 23; gender: Female; ethnicity: White; diagnosis: Ependymoma, anaplastic
+GSE261235	GSM8138381	CSF, UPN-514, Cycle 5 Day 1, F04865-GEX_F04884-CAR	CSF	; tissue: CSF; age: 20; gender: Male; ethnicity: White; diagnosis: Recurrent metastatic ependymoma
+GSE261235	GSM8138382	CSF, UPN-514, Cycle 5 Day 1, F04865-GEX_F05045-TCR	CSF	; tissue: CSF; age: 20; gender: Male; ethnicity: White; diagnosis: Recurrent metastatic ependymoma
+GSE261235	GSM8138383	CSF, UPN-515, Cycle 4 Day 2, F04866-GEX_F04899-CAR	CSF	; tissue: CSF; age: 15; gender: Female; ethnicity: White; diagnosis: DIPG
+GSE261235	GSM8138384	CSF, UPN-515, Cycle 4 Day 2, F04866-GEX_F05047-TCR	CSF	; tissue: CSF; age: 15; gender: Female; ethnicity: White; diagnosis: DIPG
+GSE261235	GSM8138385	CSF, UPN-514, Cycle 11 Day 1, F04867-GEX_F04898-CAR	CSF	; tissue: CSF; age: 20; gender: Male; ethnicity: White; diagnosis: Recurrent metastatic ependymoma
+GSE261235	GSM8138386	CSF, UPN-514, Cycle 11 Day 1, F04867-GEX_F05046-TCR	CSF	; tissue: CSF; age: 20; gender: Male; ethnicity: White; diagnosis: Recurrent metastatic ependymoma
+GSE261235	GSM8138387	CSF, UPN-574, Cycle 8 Day 1, F04868-GEX_F04900-CAR	CSF	; tissue: CSF; age: 23; gender: Female; ethnicity: White; diagnosis: Ependymoma, anaplastic
+GSE261235	GSM8138388	CSF, UPN-574, Cycle 8 Day 1, F04868-GEX_F05048-TCR	CSF	; tissue: CSF; age: 23; gender: Female; ethnicity: White; diagnosis: Ependymoma, anaplastic
+GSE261235	GSM8138389	Mixed, F04855-GEX_F04856-FB	Mixed	; tissue: Mixed; age: Mixed; gender: Mixed; ethnicity: Mixed; diagnosis: Mixed
+GSE261235	GSM8138390	Mixed, F04855-GEX_F05037-TCR	Mixed	; tissue: Mixed; age: Mixed; gender: Mixed; ethnicity: Mixed; diagnosis: Mixed
+GSE261235	GSM8138391	Mixed, F04860-GEX_F04861-FB	Mixed	; tissue: Mixed; age: Mixed; gender: Mixed; ethnicity: Mixed; diagnosis: Mixed
+GSE261235	GSM8138392	Mixed, F04860-GEX_F05041-TCR	Mixed	; tissue: Mixed; age: Mixed; gender: Mixed; ethnicity: Mixed; diagnosis: Mixed
+GSE261235	GSM8138393	Mixed, F05555-GEX_F05578-FB	Mixed	; tissue: Mixed; age: Mixed; gender: Mixed; ethnicity: Mixed; diagnosis: Mixed
+GSE261235	GSM8138394	Mixed, F05555-GEX_F05625-TCR	Mixed	; tissue: Mixed; age: Mixed; gender: Mixed; ethnicity: Mixed; diagnosis: Mixed
+GSE261235	GSM8138395	Tumor, UPN-574, Post-treatment, Tumor_Cells_CD45_negative, F05561-GEX_F05581-CAR	Tumor	; tissue: Tumor; age: 23; gender: Female; ethnicity: White; diagnosis: Ependymoma, anaplastic
+GSE261235	GSM8138396	Tumor, UPN-574, Post-treatment, Tumor_Cells_CD45_positive, F05560-GEX_F05580-CAR	Tumor	; tissue: Tumor; age: 23; gender: Female; ethnicity: White; diagnosis: Ependymoma, anaplastic
+GSE261235	GSM8138397	Tumor, UPN-574, Post-treatment, Tumor_Cells_CD45_positive, F05560-GEX_F05627-TCR	Tumor	; tissue: Tumor; age: 23; gender: Female; ethnicity: White; diagnosis: Ependymoma, anaplastic
+GSE261235	GSM8138398	Mixed, F05554-GEX_F05583-FB	Mixed	; tissue: Mixed; age: Mixed; gender: Mixed; ethnicity: Mixed; diagnosis: Mixed
+GSE261235	GSM8138399	Mixed, F05554-GEX_F05626-TCR	Mixed	; tissue: Mixed; age: Mixed; gender: Mixed; ethnicity: Mixed; diagnosis: Mixed
+GSE261235	GSM8138400	Tumor, UPN-625, Pre-treatment, Tumor_Cells_myelin_depleted, F05570-GEX_F05608-CAR	Tumor	; tissue: Tumor; age: 16; gender: Male; ethnicity: White; diagnosis: Metastatic ependymoma
+GSE261235	GSM8138401	Tumor, UPN-625, Pre-treatment, Tumor_Cells_myelin_depleted, F05570-GEX_F05630-TCR	Tumor	; tissue: Tumor; age: 16; gender: Male; ethnicity: White; diagnosis: Metastatic ependymoma
+GSE261235	GSM8138402	CAR Product, UPN-626, Product, F05565-GEX_F05607-CAR	CAR Product	; tissue: CAR Product; age: 14; gender: Male; ethnicity: Latino; diagnosis: DMG
+GSE261235	GSM8138403	CAR Product, UPN-626, Product, F05565-GEX_F05629-TCR	CAR Product	; tissue: CAR Product; age: 14; gender: Male; ethnicity: Latino; diagnosis: DMG
+GSE261235	GSM8138404	Tumor, UPN-625, Post-treatment, Tumor_Cells_CD45_positive, F05917-GEX_F05921-CAR	Tumor	; tissue: Tumor; age: 16; gender: Male; ethnicity: White; diagnosis: Metastatic ependymoma
+GSE261235	GSM8138405	Tumor, UPN-625, Post-treatment, Tumor_Cells_CD45_negative, F05918-GEX_F05922-CAR	Tumor	; tissue: Tumor; age: 16; gender: Male; ethnicity: White; diagnosis: Metastatic ependymoma
+GSE186802	GSM5661368	Single Cell Chip A	Single Cell Chip A	; disease: CSF
+GSE255850	GSM8081667	F02588-GEX_F02589-FB_Batch4	CAR Product	; tissue: CAR Product; batch: 4
+GSE255850	GSM8081668	F02621-TCR_Batch4	CAR Product	; tissue: CAR Product; batch: 4
+GSE255850	GSM8081669	F02677-GEX_F02678-FB_Batch6	CAR Product	; tissue: CAR Product; batch: 6
+GSE255850	GSM8081670	F02689-TCR_Batch6	CAR Product	; tissue: CAR Product; batch: 6
+GSE255850	GSM8081671	F03253-GEX_F03255-FB_Batch12	CAR Product	; tissue: CAR Product; batch: 12
+GSE255850	GSM8081672	F03257-TCR_Batch12	CAR Product	; tissue: CAR Product; batch: 12
+GSE255850	GSM8081673	F02981-GEX_F02982-FB_Batch8	CAR Product	; tissue: CAR Product; batch: 8
+GSE255850	GSM8081674	F03305-TCR_Batch8	CAR Product	; tissue: CAR Product; batch: 8
+GSE255850	GSM8081675	F03264-GEX_F03266-FB_Batch14	CAR Product	; tissue: CAR Product; batch: 14
+GSE255850	GSM8081676	F03268-TCR_Batch14	CAR Product	; tissue: CAR Product; batch: 14
+GSE255850	GSM8081677	F02985-GEX_F02986-FB_Batch9	CAR Product	; tissue: CAR Product; batch: 9
+GSE255850	GSM8081678	F03306-TCR_Batch9	CAR Product	; tissue: CAR Product; batch: 9
+GSE255850	GSM8081679	F03246-GEX_F03247-FB_Batch10	CAR Product	; tissue: CAR Product; batch: 10
+GSE255850	GSM8081680	F03248-TCR_Batch10	CAR Product	; tissue: CAR Product; batch: 10
+GSE255850	GSM8081681	F03263-GEX_F03265-FB_Batch13	CAR Product	; tissue: CAR Product; batch: 13
+GSE255850	GSM8081682	F03267-TCR_Batch13	CAR Product	; tissue: CAR Product; batch: 13
+GSE255850	GSM8081683	F03287-GEX_F03288-FB_Batch16	CAR Product	; tissue: CAR Product; batch: 16
+GSE255850	GSM8081684	F03296-TCR_Batch16	CAR Product	; tissue: CAR Product; batch: 16
+GSE255850	GSM8081685	F02660-GEX_F02661-FB_Batch5	CAR Product	; tissue: CAR Product; batch: 5
+GSE255850	GSM8081686	F02686-TCR_Batch5	CAR Product	; tissue: CAR Product; batch: 5
+GSE255850	GSM8081687	F03289-GEX_F03290-FB_Batch17	CAR Product	; tissue: CAR Product; batch: 17
+GSE255850	GSM8081688	F03297-TCR_Batch17	CAR Product	; tissue: CAR Product; batch: 17
+GSE255850	GSM8081689	F03293-GEX_F03294-FB_Batch19	CAR Product	; tissue: CAR Product; batch: 19
+GSE255850	GSM8081690	F03299-TCR_Batch19	CAR Product	; tissue: CAR Product; batch: 19
+GSE255850	GSM8081691	F03254-GEX_F03256-FB_Batch11	CAR Product	; tissue: CAR Product; batch: 11
+GSE255850	GSM8081692	F03258-TCR_Batch11	CAR Product	; tissue: CAR Product; batch: 11
+GSE255850	GSM8081693	F02397-GEX_F02398-FB_Batch2	CAR Product	; tissue: CAR Product; batch: 2
+GSE255850	GSM8081694	F03976-TCR_Batch2	CAR Product	; tissue: CAR Product; batch: 2
+GSE255850	GSM8081695	F03291-GEX_F03292-FB_Batch18	CAR Product	; tissue: CAR Product; batch: 18
+GSE255850	GSM8081696	F03298-TCR_Batch18	CAR Product	; tissue: CAR Product; batch: 18
+GSE255850	GSM8081697	F03285-GEX_F03286-FB_Batch15	CAR Product	; tissue: CAR Product; batch: 15
+GSE255850	GSM8081698	F03295-TCR_Batch15	CAR Product	; tissue: CAR Product; batch: 15
+GSE255850	GSM8081699	F02323-GEX_F02325-FB_Batch1	CAR Product	; tissue: CAR Product; batch: 1
+GSE255850	GSM8081700	F02574-GEX_F02575-FB_Batch3	CAR Product	; tissue: CAR Product; batch: 3
+GSE255850	GSM8081701	F02619-TCR_Batch3	CAR Product	; tissue: CAR Product; batch: 3
+GSE255850	GSM8081702	F02576-GEX_F02577-FB_Batch3	CAR Product	; tissue: CAR Product; batch: 3
+GSE255850	GSM8081703	F02620-TCR_Batch3	CAR Product	; tissue: CAR Product; batch: 3
+GSE255850	GSM8081704	F02736-GEX_F02755-FB_Batch7	CAR Product	; tissue: CAR Product; batch: 7
+GSE255850	GSM8081705	F02754-TCR_Batch7	CAR Product	; tissue: CAR Product; batch: 7
+GSE284343	GSM8682685	Multiome, #1632, CAR-ATC, GEX	Peripheral blood	; library type: mRNA; tissue: Peripheral blood; cell line: Activated T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1632
+GSE284343	GSM8682686	Multiome, #1632, CAR-VST, GEX	Peripheral blood	; library type: mRNA; tissue: Peripheral blood; cell line: EBV virus-specific T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1632
+GSE284343	GSM8682687	Multiome, #1290, CAR-ATC, GEX	Peripheral blood	; library type: mRNA; tissue: Peripheral blood; cell line: Activated T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1290
+GSE284343	GSM8682688	Multiome, #1290, CAR-VST, GEX	Peripheral blood	; library type: mRNA; tissue: Peripheral blood; cell line: EBV virus-specific T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1290
+GSE284343	GSM8682689	Multiome, #1144, CAR-ATC, GEX	Peripheral blood	; library type: mRNA; tissue: Peripheral blood; cell line: Activated T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1144
+GSE284343	GSM8682690	Multiome, #1144, CAR-VST, GEX	Peripheral blood	; library type: mRNA; tissue: Peripheral blood; cell line: EBV virus-specific T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1144
+GSE284343	GSM8682691	Multiome, #1632, CAR-ATC, hTCR	Peripheral blood	; library type: TCR; tissue: Peripheral blood; cell line: Activated T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1632
+GSE284343	GSM8682692	Multiome, #1632, CAR-VST, hTCR	Peripheral blood	; library type: TCR; tissue: Peripheral blood; cell line: EBV virus-specific T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1632
+GSE284343	GSM8682693	Multiome, #1290, CAR-ATC, hTCR	Peripheral blood	; library type: TCR; tissue: Peripheral blood; cell line: Activated T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1290
+GSE284343	GSM8682694	Multiome, #1290, CAR-VST, hTCR	Peripheral blood	; library type: TCR; tissue: Peripheral blood; cell line: EBV virus-specific T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1290
+GSE284343	GSM8682695	Multiome, #1144, CAR-ATC, hTCR	Peripheral blood	; library type: TCR; tissue: Peripheral blood; cell line: Activated T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1144
+GSE284343	GSM8682696	Multiome, #1144, CAR-VST, hTCR	Peripheral blood	; library type: TCR; tissue: Peripheral blood; cell line: EBV virus-specific T cells; cell type: T cells; genotype: GD2 1st gen CAR; treatment: CAR-T products; batch: Patient #1144

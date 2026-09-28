@@ -1,0 +1,293 @@
+{
+  "manifest": "manifest_native",
+  "track": "naive (non-CAR-T) CELLxGENE cohorts",
+  "generated_by": "naive-cohort acquisition track",
+  "n_datasets": 5,
+  "total_cells": 1151331,
+  "prior_therapy_vocabulary": [
+    "none",
+    "recurrent",
+    "autopsy",
+    "chemotherapy",
+    "unknown"
+  ],
+  "subset_parent_overlap": {
+    "pedHGG_myeloid_in_pedHGG_whole": {
+      "n_shared_barcodes": 24551,
+      "frac_of_subset": 1.0
+    },
+    "NBL_macrophage_in_NBL_whole": {
+      "n_shared_barcodes": 14344,
+      "frac_of_subset": 1.0
+    }
+  },
+  "obs_schema": [
+    "dataset",
+    "source",
+    "sample_id",
+    "donor_id",
+    "tumour_family",
+    "treatment",
+    "timepoint",
+    "material",
+    "car_construct",
+    "compartment_author",
+    "cell_type_author",
+    "prior_therapy"
+  ],
+  "datasets": [
+    {
+      "file": "native_pedHGG_myeloid.h5ad",
+      "clean_path": "/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_pedHGG_myeloid.h5ad",
+      "dataset": "pedHGG_myeloid",
+      "source": "cellxgene:4fa18826-7415-4f0b-92fd-31fb2b60838d",
+      "uuid": "4fa18826-7415-4f0b-92fd-31fb2b60838d",
+      "title": "Longitudinal single-nucleus RNA-seq atlas of myeloid cells in pediatric high-grade glioma",
+      "n_cells": 24551,
+      "n_genes": 19089,
+      "nnz": 47059393,
+      "is_raw_counts": true,
+      "obs_value_counts": {
+        "tumour_family": {
+          "paediatric_HGG": 24551
+        },
+        "treatment": {
+          "naive": 24551
+        },
+        "timepoint": {
+          "naive": 24551
+        },
+        "material": {
+          "tumour_tissue": 24551
+        },
+        "prior_therapy": {
+          "recurrent": 10999,
+          "none": 6851,
+          "autopsy": 6701
+        },
+        "car_construct": {
+          "none": 24551
+        }
+      },
+      "n_samples": 63,
+      "n_donors": 16,
+      "author_label_columns": "compartment_author=derived constant 'Macrophages/Microglia' (object is a myeloid subset); cell_type_author=cell_labels1 (11 author myeloid states); prior_therapy from obs['timepoint']",
+      "sample_id_source": "orig.ident",
+      "donor_id_source": "donor_id",
+      "receptor_genes_present": {
+        "IL18": true,
+        "IL18R1": true,
+        "IL18RAP": true,
+        "IL18BP": true,
+        "LTBR": true,
+        "TNFRSF14": true,
+        "TNFRSF6B": false,
+        "TNFSF14": true,
+        "CD44": true
+      },
+      "notes": "counts copied verbatim from raw/X of the deposit; X is CSR float32 integer counts; var_names = upper-case HGNC symbols from raw/var['feature_name'] with 5 duplicate symbol(s) suffixed -1/-2; original Ensembl id kept in var['feature_id'] and var['ensembl_id']; obs_names prefixed '<dataset>|'; timepoint forced to 'naive' per contract - author disease-course stage is in prior_therapy (vocabulary: none | recurrent | autopsy | chemotherapy | unknown)"
+    },
+    {
+      "file": "native_NBL_macrophage.h5ad",
+      "clean_path": "/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_NBL_macrophage.h5ad",
+      "dataset": "NBL_macrophage",
+      "source": "cellxgene:7b95971d-05e6-4060-9e52-f7148050bbba",
+      "uuid": "7b95971d-05e6-4060-9e52-f7148050bbba",
+      "title": "snRNA-seq of Macrophages in high-risk Neuroblastoma before and after chemotherapy",
+      "n_cells": 14344,
+      "n_genes": 20537,
+      "nnz": 35855769,
+      "is_raw_counts": true,
+      "obs_value_counts": {
+        "tumour_family": {
+          "neuroblastoma": 14344
+        },
+        "treatment": {
+          "naive": 14344
+        },
+        "timepoint": {
+          "naive": 14344
+        },
+        "material": {
+          "tumour_tissue": 14344
+        },
+        "prior_therapy": {
+          "chemotherapy": 12011,
+          "none": 2333
+        },
+        "car_construct": {
+          "none": 14344
+        }
+      },
+      "n_samples": 79,
+      "n_donors": 22,
+      "author_label_columns": "compartment_author=cell_type ('macrophage', constant); cell_type_author=cell_state (8 author macrophage states); prior_therapy from obs['Stage_Code'] (DX/PTX)",
+      "sample_id_source": "orig.ident",
+      "donor_id_source": "donor_id",
+      "receptor_genes_present": {
+        "IL18": true,
+        "IL18R1": true,
+        "IL18RAP": true,
+        "IL18BP": true,
+        "LTBR": true,
+        "TNFRSF14": true,
+        "TNFRSF6B": true,
+        "TNFSF14": true,
+        "CD44": true
+      },
+      "notes": "counts copied verbatim from raw/X of the deposit; X is CSR float32 integer counts; var_names = upper-case HGNC symbols from raw/var['feature_name'] with 9 duplicate symbol(s) suffixed -1/-2; original Ensembl id kept in var['feature_id'] and var['ensembl_id']; obs_names prefixed '<dataset>|'; timepoint forced to 'naive' per contract - author disease-course stage is in prior_therapy (vocabulary: none | recurrent | autopsy | chemotherapy | unknown)"
+    },
+    {
+      "file": "native_adultGBM_GBmap.h5ad",
+      "clean_path": "/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_adultGBM_GBmap.h5ad",
+      "dataset": "adultGBM_GBmap",
+      "source": "cellxgene:c888b684-6c51-431f-972a-6c963044cef0",
+      "uuid": "c888b684-6c51-431f-972a-6c963044cef0",
+      "title": "Core GBmap",
+      "n_cells": 338564,
+      "n_genes": 27632,
+      "nnz": 718129363,
+      "is_raw_counts": true,
+      "obs_value_counts": {
+        "tumour_family": {
+          "adult_GBM": 338564
+        },
+        "treatment": {
+          "naive": 338564
+        },
+        "timepoint": {
+          "naive": 338564
+        },
+        "material": {
+          "tumour_tissue": 338564
+        },
+        "prior_therapy": {
+          "unknown": 165421,
+          "recurrent": 99478,
+          "none": 73665
+        },
+        "car_construct": {
+          "none": 338564
+        }
+      },
+      "n_samples": 140,
+      "n_donors": 110,
+      "author_label_columns": "compartment_author=annotation_level_2 (6 compartments); cell_type_author=annotation_level_4 (54 fine states); prior_therapy from obs['stage'] (Primary/Recurrent)",
+      "sample_id_source": "sample, falling back to donor_id where sample=='unknown' (315,290/338,564 cells)",
+      "donor_id_source": "donor_id",
+      "receptor_genes_present": {
+        "IL18": true,
+        "IL18R1": true,
+        "IL18RAP": true,
+        "IL18BP": true,
+        "LTBR": true,
+        "TNFRSF14": true,
+        "TNFRSF6B": true,
+        "TNFSF14": true,
+        "CD44": true
+      },
+      "notes": "counts copied verbatim from raw/X of the deposit; X is CSR float32 integer counts; var_names = upper-case HGNC symbols from raw/var['feature_name'] with 7 duplicate symbol(s) suffixed -1/-2; original Ensembl id kept in var['feature_id'] and var['ensembl_id']; obs_names prefixed '<dataset>|'; timepoint forced to 'naive' per contract - author disease-course stage is in prior_therapy (vocabulary: none | recurrent | autopsy | chemotherapy | unknown)"
+    },
+    {
+      "file": "native_pedHGG_whole.h5ad",
+      "clean_path": "/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_pedHGG_whole.h5ad",
+      "dataset": "pedHGG_whole",
+      "source": "cellxgene:843c1459-e852-429c-9339-17b5760e7716",
+      "uuid": "843c1459-e852-429c-9339-17b5760e7716",
+      "title": "Longitudinal single-nucleus RNA-seq atlas of pediatric high-grade glioma",
+      "n_cells": 401253,
+      "n_genes": 19089,
+      "nnz": 913755228,
+      "is_raw_counts": true,
+      "obs_value_counts": {
+        "tumour_family": {
+          "paediatric_HGG": 401253
+        },
+        "treatment": {
+          "naive": 401253
+        },
+        "timepoint": {
+          "naive": 401253
+        },
+        "material": {
+          "tumour_tissue": 401253
+        },
+        "prior_therapy": {
+          "none": 155957,
+          "recurrent": 150803,
+          "autopsy": 94493
+        },
+        "car_construct": {
+          "none": 401253
+        }
+      },
+      "n_samples": 63,
+      "n_donors": 16,
+      "author_label_columns": "compartment_author=cell_type_author=merged_cellType (7 labels; deposit carries no finer author level in the whole-tissue object); prior_therapy from obs['Timepoint_3']",
+      "sample_id_source": "orig.ident",
+      "donor_id_source": "donor_id",
+      "receptor_genes_present": {
+        "IL18": true,
+        "IL18R1": true,
+        "IL18RAP": true,
+        "IL18BP": true,
+        "LTBR": true,
+        "TNFRSF14": true,
+        "TNFRSF6B": false,
+        "TNFSF14": true,
+        "CD44": true
+      },
+      "notes": "counts copied verbatim from raw/X of the deposit; X is CSR float32 integer counts; var_names = upper-case HGNC symbols from raw/var['feature_name'] with 5 duplicate symbol(s) suffixed -1/-2; original Ensembl id kept in var['feature_id'] and var['ensembl_id']; obs_names prefixed '<dataset>|'; timepoint forced to 'naive' per contract - author disease-course stage is in prior_therapy (vocabulary: none | recurrent | autopsy | chemotherapy | unknown)"
+    },
+    {
+      "file": "native_NBL_whole.h5ad",
+      "clean_path": "/Users/jc-chan/Desktop/Menger/Experiment/Seq/GB Atlas/clean/native_NBL_whole.h5ad",
+      "dataset": "NBL_whole",
+      "source": "cellxgene:afae4675-434d-4e89-b5ce-2854c9dc38a3",
+      "uuid": "afae4675-434d-4e89-b5ce-2854c9dc38a3",
+      "title": "snRNA-seq of all cells in high-risk Neuroblastoma before and after chemotherapy",
+      "n_cells": 372619,
+      "n_genes": 20537,
+      "nnz": 988725161,
+      "is_raw_counts": true,
+      "obs_value_counts": {
+        "tumour_family": {
+          "neuroblastoma": 372619
+        },
+        "treatment": {
+          "naive": 372619
+        },
+        "timepoint": {
+          "naive": 372619
+        },
+        "material": {
+          "tumour_tissue": 372619
+        },
+        "prior_therapy": {
+          "chemotherapy": 219882,
+          "none": 152737
+        },
+        "car_construct": {
+          "none": 372619
+        }
+      },
+      "n_samples": 85,
+      "n_donors": 22,
+      "author_label_columns": "compartment_author=cell_type_author=cell_type (11 CL-mapped author labels; deposit carries no finer free-text author level); prior_therapy from obs['Stage_Code'] (DX/PTX)",
+      "sample_id_source": "orig.ident",
+      "donor_id_source": "donor_id",
+      "receptor_genes_present": {
+        "IL18": true,
+        "IL18R1": true,
+        "IL18RAP": true,
+        "IL18BP": true,
+        "LTBR": true,
+        "TNFRSF14": true,
+        "TNFRSF6B": true,
+        "TNFSF14": true,
+        "CD44": true
+      },
+      "notes": "counts copied verbatim from raw/X of the deposit; X is CSR float32 integer counts; var_names = upper-case HGNC symbols from raw/var['feature_name'] with 9 duplicate symbol(s) suffixed -1/-2; original Ensembl id kept in var['feature_id'] and var['ensembl_id']; obs_names prefixed '<dataset>|'; timepoint forced to 'naive' per contract - author disease-course stage is in prior_therapy (vocabulary: none | recurrent | autopsy | chemotherapy | unknown)"
+    }
+  ]
+}
