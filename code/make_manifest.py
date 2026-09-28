@@ -186,7 +186,7 @@ def build(dirs: list[str], *, quick: bool, workers: int) -> int:
     fields = ["path", "bytes", "size_h", "sha256", "mtime",
               "accession", "source", "dataset", "role"]
     with MANIFEST.open("w", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=fields)
+        w = csv.DictWriter(fh, fieldnames=fields, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
@@ -217,7 +217,7 @@ def relabel() -> int:
             changed += 1
 
     with MANIFEST.open("w", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=fields)
+        w = csv.DictWriter(fh, fieldnames=fields, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 

@@ -71,11 +71,13 @@ GB Atlas/
 │   ├── requirements.lock.txt  full pinned resolution
 │   ├── verify_env.py          import + functional checks
 │   ├── extract_session.py     rebuild code/ + docs/ from the session export
+│   ├── push_github.sh         create the private repo and push the code layer
 │   └── gbm-sc/                the venv itself (git-ignored)
 │
 ├── code/                    pipeline source recovered from the session
 │   ├── sccount.py             chunked compartment × gene statistics from h5ad
 │   ├── spatial_score.py       Visium candidate-localisation scoring
+│   ├── make_manifest.py       build / verify data/MANIFEST.csv
 │   └── build_browser.py       builds the interactive payload browser HTML
 │
 ├── docs/                    plan, rubric, memo, and the full session record
@@ -89,6 +91,7 @@ GB Atlas/
 ├── raw/     source h5ad + GEO downloads          (~22 G, not in git)
 ├── clean/   QC'd / harmonised per-dataset h5ad   (~19 G, not in git)
 ├── atlas/   assembled atlas + screen outputs     (~13 G, not in git)
+├── data/    MANIFEST.csv — hash + accession for all 323 data files
 ├── logs/    fetch manifests, QC tables, build_cart.py
 ├── ref/     external annotation (UniProt, CellPhoneDB) — re-fetchable
 └── results/ figures/ and tables/ from re-runs
@@ -99,17 +102,29 @@ GB Atlas/
 ## Data
 
 The sequencing payloads are **already on disk** and are **not committed as git
-blobs**. Roughly 55 G across `raw/`, `clean/` and `atlas/`, with single files up
-to 7.6 G.
+blobs**. 54 G across 323 files, with single files up to 7.6 G.
 
 That is past the point where git is useful: plain git would roughly double
 on-disk usage (≈110 G against 121 G free) and be unpushable, and Git LFS on
 GitHub caps objects at 2 G each — six files here exceed that. So the repo tracks
 **code, configuration and provenance**, and the data is identified by content
-hash and accession instead. `.gitattributes` documents how to switch a subtree to
-LFS if you later want that.
+hash and accession in `data/MANIFEST.csv`. `.gitattributes` documents how to
+switch a subtree to LFS if you later want that.
 
-Everything is re-fetchable from its recorded accession:
+```bash
+./env/gbm-sc/bin/python code/make_manifest.py                # build (hashes 54 G)
+./env/gbm-sc/bin/python code/make_manifest.py --check        # verify hashes
+./env/gbm-sc/bin/python code/make_manifest.py --check --quick  # size-only, fast
+./env/gbm-sc/bin/python code/make_manifest.py --relabel      # refresh provenance
+```
+
+Every file over 50 M resolves to a source:
+
+| Source | Files | Size | |
+|---|---|---|---|
+| CELLxGENE | 10 | 22.5 G | 5 discovery atlases, keyed by collection hash |
+| GEO | 204 | 18.5 G | 5 CAR-T trial series, keyed by GSE accession |
+| derived | 93 | 13.0 G | `atlas/` assemblies — regenerate, do not re-fetch |
 
 | Tier | Datasets |
 |---|---|
@@ -117,9 +132,27 @@ Everything is re-fetchable from its recorded accession:
 | Treated (CAR-T) | GEO `GSE242790` (EGFRvIII + pembrolizumab), `GSE261235` (IL13BBz), `GSE186802` (GD2/H3K27M), `GSE255850` (IL13Rα2, product), `GSE284343` (GD2, product) |
 | Spatial (Visium) | GEO `GSE237183`, `GSE341225`, `GSE268577`, `GSE280990`, `GSE306506`, `GSE332618` — *not currently on disk* |
 
+The harmonised copies in `clean/` drop the collection hash from their filename, so
+the manifest maps them back to their upstream accession by name.
 `docs/atlas_inventory.csv` records all 21 candidate datasets with the reason for
 each exclusion; `logs/download_urls.tsv` and `logs/fetch.sh` hold the original
 fetch commands.
+
+---
+
+## Publishing
+
+`env/push_github.sh` creates a **private** GitHub repo and pushes the code layer
+(44 files, ~4.7 MB). It refuses to run on a dirty tree, lists exactly what will
+be published, and asks before pushing.
+
+```bash
+gh auth login              # one interactive step, do this first
+bash env/push_github.sh    # or: bash env/push_github.sh my-repo-name
+```
+
+The data directories never leave the machine — they are git-ignored, and only
+their hashes and accessions are in `data/MANIFEST.csv`.
 
 ---
 
